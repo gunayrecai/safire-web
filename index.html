@@ -10,7 +10,7 @@
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://gunayrecai.github.io/safire-web/" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="assets/ana-ekran.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <meta name="theme-color" content="#6b21a8" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -24,11 +24,15 @@
   <meta property="og:title" content="Safire ERP | Yedek Parça ve Ticari İşletmeler İçin Tam Kontrol" />
   <meta property="og:description" content="Excel karmaşasına ve dağınık sipariş listelerine son verin. Masaüstü, tarayıcı ve mobil cihazlardan aynı merkez veri üzerinde eşzamanlı çalışın. Bedelsiz kurulum ve eğitim fırsatı." />
   <meta property="og:url" content="https://gunayrecai.github.io/safire-web/" />
+  <meta property="og:image" content="https://gunayrecai.github.io/safire-web/assets/og-safire-erp.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Safire ERP - Yedek Parça ve Genel Ticaret İşletmeleri İçin Stok Takip ve Ticari Yönetim Yazılımı" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta property="og:image" content="https://gunayrecai.github.io/safire-web/assets/ana-ekran.png" />
-  <meta name="twitter:image" content="https://gunayrecai.github.io/safire-web/assets/ana-ekran.png" />
+  <meta name="twitter:image" content="https://gunayrecai.github.io/safire-web/assets/og-safire-erp.jpg" />
+  <meta name="twitter:image:alt" content="Safire ERP - Merkezi Stok Takip ve Ticari Yönetim Yazılımı" />
   <meta name="twitter:title" content="Safire ERP - Merkezi Stok Takip ve Ticari Yönetim Yazılımı" />
   <meta name="twitter:description" content="Stok, cari, fatura, irsaliye, mobil barkod ve Tedarik Takip süreçlerini tek merkezde yönetin." />
 
@@ -43,7 +47,7 @@
         "alternateName": "Safire ERP Stok Takip Sistemi",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows, Web Tarayıcı, Android Mobil & El Terminali",
-        "softwareVersion": "1.0.414",
+        "softwareVersion": "1.0.417",
         "description": "Yedek parça ve genel ticaret işletmeleri için geliştirilmiş; barkod destekli stok takip, cari, fatura, irsaliye, kasa, mobil barkod ve Tedarik Takip modüllerini tek çatı altında toplayan merkezi ticari yazılım.",
         "url": "https://gunayrecai.github.io/safire-web/",
         "offers": {
@@ -73,7 +77,7 @@
         "sameAs": [ "https://github.com/gunayrecai/safire-web" ],
         "telephone": "0-533-6514467",
         "email": "recai_6789@hotmail.com",
-        "priceRange": "â‚º",
+        "priceRange": "₺",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Süreyya Halefoğlu cad. Enis Apt. 62/5",
@@ -156,32 +160,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-          },
-          colors: {
-            safire: {
-              50: '#faf5ff',
-              100: '#f3e8ff',
-              200: '#e9d5ff',
-              500: '#a855f7',
-              600: '#9333ea',
-              700: '#7e22ce',
-              800: '#6b21a8',
-              900: '#581c87',
-              950: '#3b0764',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Tailwind CSS: statik derlenmis (assets/site.css). CDN yok; sayfa JS bagimliligi olmadan aninda yuklenir. -->
+  <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-safire-700 selection:text-white">
 
@@ -582,9 +562,7 @@
               <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
               <span class="font-medium text-slate-700">SQLite & Merkez API - Aktif</span>
             </div>
-            <div class="font-mono">v1.0.414</div>
-            <div>Safire ERP v1.0.414 | 
-        <div class="text-xs text-slate-400 mt-2"><a href="kvkk.html" class="hover:text-safire-400">KVKK</a> | <a href="gizlilik.html" class="hover:text-safire-400">Gizlilik</a> | <a href="cerez.html" class="hover:text-safire-400">Çerez</a> | <a href="404.html" class="hover:text-safire-400">404</a></div>© 2026 Safire Bilgisayar</div>
+            <div class="font-mono">Safire ERP v1.0.417</div>
           </div>
         </div>
       </div>
@@ -1052,6 +1030,8 @@
               <textarea id="notes" rows="3" placeholder="Örn: 3 masaüstü, 2 mobil kullanıcı için stok ve tedarik takibi kullanmak istiyoruz." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-safire-600 focus:border-transparent"></textarea>
             </div>
 
+            <p id="formErrorText" class="hidden text-xs font-semibold text-rose-700 bg-rose-50 border border-rose-200 rounded-xl px-3 py-2"></p>
+
             <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-safire-700 to-safire-800 hover:from-safire-800 hover:to-safire-900 text-white font-bold text-sm sm:text-base shadow-lg shadow-safire-800/20 transition cursor-pointer">
               Bedelsiz Kurulum Talebini Gönder
             </button>
@@ -1064,8 +1044,17 @@
               <span>Talebiniz Hazırlandı!</span>
             </div>
             <p id="formSummaryText" class="text-sm text-emerald-900 leading-relaxed"></p>
+            <p class="text-xs text-emerald-800/90 leading-relaxed">
+              Bu site statik (GitHub Pages) olduğu için talebiniz doğrudan sunucuya kaydedilmez. Aşağıdaki kanallardan biriyle bize iletirseniz aynı gün içinde dönüş yapalım.
+            </p>
             <div class="flex flex-wrap gap-2 pt-1">
-              <button type="button" onclick="copyRequestSummary()" class="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition cursor-pointer">
+              <button type="button" onclick="sendRequestViaWhatsApp()" class="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold transition cursor-pointer">
+                WhatsApp ile Gönder
+              </button>
+              <button type="button" onclick="sendRequestViaEmail()" class="px-4 py-2 rounded-xl bg-white hover:bg-emerald-100 border border-emerald-300 text-emerald-800 text-xs font-bold transition cursor-pointer">
+                E-posta ile Gönder
+              </button>
+              <button type="button" onclick="copyRequestSummary()" class="px-4 py-2 rounded-xl bg-slate-700 hover:bg-slate-800 text-white text-xs font-bold transition cursor-pointer">
                 Talep Özetini Kopyala
               </button>
               <span id="copyFeedback" class="text-xs font-semibold text-emerald-700 self-center hidden">✓ Panoya kopyalandı!</span>
@@ -1157,7 +1146,7 @@
                 <p class="text-xs text-safire-700">Müşteri geri bildirimleriniz bizim için değerlidir.</p>
               </div>
             </div>
-            <a href="https://g.page/r/..." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 w-full py-3 rounded-xl bg-safire-700 hover:bg-safire-800 text-white text-sm font-bold transition shadow-md shadow-safire-700/20">
+            <a href="https://www.google.com/maps/search/?api=1&query=Safire%20Bilgisayar%20S%C3%BCreyya%20Halefo%C4%9Flu%20cad.%20Enis%20Apt.%2062%2F5%20Antakya%20Hatay" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 w-full py-3 rounded-xl bg-safire-700 hover:bg-safire-800 text-white text-sm font-bold transition shadow-md shadow-safire-700/20">
               <span>Yorum Yaz & Değerlendir</span>
               <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </a>
@@ -1168,7 +1157,7 @@
   </section>
 
   <!-- KURUMSAL FOOTER -->
-  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800">
+  <footer id="business" class="bg-slate-950 text-slate-400 border-t border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800/80">
         <!-- Marka Özeti -->
@@ -1223,7 +1212,7 @@
       </div>
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-        <div>© 2026 Safire Bilgisayar. Tüm hakları saklıdır. (Safire ERP v1.0.414)</div>
+        <div>© 2026 Safire Bilgisayar. Tüm hakları saklıdır. (Safire ERP v1.0.417)</div>
         <div class="text-slate-500">Yedek Parça • Stok Takip • Cari • İrsaliye • Fatura • Tedarik Takip</div>
       </div>
     </div>
@@ -1596,13 +1585,14 @@
     // Ücretsiz Kurulum Formu İşlemleri
     let lastRequestSummary = '';
 
-    function onFormSuccess(company, contact, phone, city, reqType, errorMsg = null) {
+    function onFormSuccess(company, contact, phone, city, reqType) {
       const successBox = document.getElementById('formSuccessBox');
       const summaryText = document.getElementById('formSummaryText');
-      let msg = `Sayın ${contact} (${company}), taleminiz başarıyla alındı. Ekibimiz ${phone} numarası üzerinden sizinle iletişime geçerek ${city} için kurulum ve eğitim planını netleştirecektir.`;
-      if (errorMsg) msg += ' (Sunucuya bağlanılamadı: ' + errorMsg + ')';
-      summaryText.textContent = msg;
+      summaryText.textContent = 'Sayın ' + contact + ' (' + company + '), ' + city + ' için ' + reqType + ' talebiniz hazırlandı. Talebinizi WhatsApp ya da e-posta ile bize ilettiğinizde ekibimiz ' + phone + ' numarasından sizinle iletişime geçerek kurulum ve eğitim planını netleştirecektir.';
       successBox.classList.remove('hidden');
+      if (typeof successBox.scrollIntoView === 'function') {
+        successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
     }
 
     function handleInstallSubmit(event) {
@@ -1613,40 +1603,68 @@
       const city = document.getElementById('cityDistrict').value.trim();
       const reqType = document.getElementById('requestType').value;
       const notes = document.getElementById('notes').value.trim();
+      const errorText = document.getElementById('formErrorText');
 
-      lastRequestSummary = `Safire ERP Kurulum Talebi | Firma: ${company} | Yetkili: ${contact} | Tel: ${phone} | Konum: ${city} | Talep: ${reqType}${notes ? ' | Not: ' + notes : ''}`;
+      if (!company || !contact || !phone || !city) {
+        if (errorText) {
+          errorText.textContent = 'Lütfen zorunlu alanları doldurun: İşletme/Firma, Adınız Soyadınız, Telefon ve Şehir/İlçe.';
+          errorText.classList.remove('hidden');
+        }
+        return;
+      }
+      if (errorText) errorText.classList.add('hidden');
 
-      // Gerçek API'ye gönderme (örnek endpoint)
-      fetch('/api/kurulum-talep', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          company, contact, phone, city, reqType, notes,
-          timestamp: new Date().toISOString()
-        })
-      })
-      .then(async (res) => {
-        if (!res.ok) throw new Error('Sunucu hatası: ' + res.status);
-        const data = await res.json();
-        onFormSuccess(company, contact, phone, city, reqType);
-        document.getElementById('installForm').reset();
-      })
-      .catch((err) => {
-        // API yoksa fallback: yerel olarak özet oluştur ve panoya kopyala
-        onFormSuccess(company, contact, phone, city, reqType, err.message);
-        copyRequestSummary();
-      });
+      const lines = [
+        'Safire ERP Kurulum Talebi',
+        'Firma: ' + company,
+        'Yetkili: ' + contact,
+        'Telefon: ' + phone,
+        'Konum: ' + city,
+        'Talep: ' + reqType
+      ];
+      if (notes) lines.push('Not: ' + notes);
+      lines.push('Gönderim: ' + new Date().toLocaleString('tr-TR'));
+      lastRequestSummary = lines.join('\n');
+
+      onFormSuccess(company, contact, phone, city, reqType);
+      document.getElementById('installForm').reset();
     }
-    function copyRequestSummary() {
-      if (!lastRequestSummary) return;
-      const tempInput = document.createElement('textarea');
-      tempInput.value = lastRequestSummary;
-      document.body.appendChild(tempInput);
-      tempInput.select();
-      document.execCommand('copy');
-      document.body.removeChild(tempInput);
 
+    function sendRequestViaWhatsApp() {
+      if (!lastRequestSummary) return;
+      const url = 'https://wa.me/905336514467?text=' + encodeURIComponent(lastRequestSummary);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    function sendRequestViaEmail() {
+      if (!lastRequestSummary) return;
+      const subject = 'Safire ERP Kurulum Talebi';
+      window.location.href = 'mailto:recai_6789@hotmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lastRequestSummary);
+    }
+
+    async function copyRequestSummary() {
+      if (!lastRequestSummary) return;
       const feedback = document.getElementById('copyFeedback');
+      let ok = false;
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(lastRequestSummary);
+          ok = true;
+        }
+      } catch (e) { ok = false; }
+      if (!ok) {
+        const tempInput = document.createElement('textarea');
+        tempInput.value = lastRequestSummary;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'fixed';
+        tempInput.style.top = '-1000px';
+        tempInput.style.opacity = '0';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(tempInput);
+      }
+      feedback.textContent = ok ? '✓ Panoya kopyalandı!' : 'Kopyalanamadı — özet metnini elle seçebilirsiniz.';
       feedback.classList.remove('hidden');
       setTimeout(() => feedback.classList.add('hidden'), 3000);
     }
@@ -1658,7 +1676,7 @@
       <div class="flex-1">
         <h4 class="text-sm sm:text-base font-extrabold text-slate-900 mb-1">Çerez Politikası</h4>
         <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
-          Web sitemizde deneyiminizi iyileştirmek ve trafik analizi yapmak için çerezler kullanıyoruz. Detaylı bilgi için <a href="cerez.html" class="text-safire-700 font-semibold hover:underline">Çerez Politikası</a> sayfasına göz atabilirsiniz.
+          Web sitemizde deneyiminizi iyileştirmek için yalnızca çerez tercihiniz hatırlanır. Sitede reklam ağı, sosyal medya pikseli veya davranışsal profilleme aracı kullanılmaz. Detaylı bilgi için <a href="cerez.html" class="text-safire-700 font-semibold hover:underline">Çerez Politikası</a> sayfasına göz atabilirsiniz.
         </p>
       </div>
       <div class="flex gap-2 sm:gap-3 mt-3 sm:mt-0">
@@ -1690,6 +1708,5 @@
       }
     });
   </script>
-</body>
 </body>
 </html>

@@ -1,0 +1,13 @@
+{
+  "name": "safire-web",
+  "version": "1.0.417",
+  "private": true,
+  "description": "Safire ERP kurumsal tanitim sitesi (GitHub Pages)",
+  "scripts": {
+    "build:css": "tailwindcss -i src/tailwind.css -o assets/site.css --minify",
+    "watch:css": "tailwindcss -i src/tailwind.css -o assets/site.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
