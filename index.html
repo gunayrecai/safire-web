@@ -3,12 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Safire ERP | Yedek Parça ve Genel Ticaret İçin Stok Takip & Ticari Yazılım</title>
-  <meta name="description" content="Safire ERP; yedek parça ve genel ticaret işletmeleri için geliştirilmiş, barkod destekli stok takip, cari hesap, fatura, irsaliye, kasa, mobil el terminali ve Tedarik Takip modüllerini tek merkezde birleştiren ticari yazılımdır." />
-  <meta name="keywords" content="Safire ERP, stok takip programı, yedek parça yazılımı, tedarik takip, cari hesap, ön muhasebe, barkod el terminali, irsaliye fatura programı, FIFO LIFO maliyet analizi, Safire Bilgisayar" />
+  <title>Safire ERP | Yedek Parça Stok Takip Programı, Tedarik Takip & Fatura Yazılımı (Antakya, Hatay)</title>
+  <meta name="description" content="Antakya / Hatay'da yedek parça ve genel ticaret işletmeleri için stok takip programı: barkodlu stok, cari hesap, alış-satış fatura ve irsaliye, kasa, tedarik takip (eksik kalem analizi), mobil barkod ve FIFO/LIFO maliyet raporları. Kurulum, veri aktarımı ve eğitim bedelsiz: 0533 651 44 67." />
+  <meta name="keywords" content="yedek parça stok takip programı, stok takip yazılımı, stok takip programı Antakya, yedek parça yazılımı Hatay, tedarik takip programı, sipariş fişi yazılımı, irsaliye fatura programı, cari hesap programı, barkodlu stok takip, el terminali stok, ön muhasebe yazılımı, FIFO LIFO maliyet raporu, Safire ERP, Safire Bilgisayar" />
   <meta name="author" content="Safire Bilgisayar" />
   <meta name="robots" content="index, follow" />
+  <meta name="geo.region" content="TR-31" />
+  <meta name="geo.placename" content="Antakya, Hatay" />
   <link rel="canonical" href="https://gunayrecai.github.io/safire-web/" />
+  <link rel="alternate" hreflang="tr" href="https://gunayrecai.github.io/safire-web/" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <meta name="theme-color" content="#6b21a8" />
@@ -21,8 +24,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:site_name" content="Safire ERP" />
-  <meta property="og:title" content="Safire ERP | Yedek Parça ve Ticari İşletmeler İçin Tam Kontrol" />
-  <meta property="og:description" content="Excel karmaşasına ve dağınık sipariş listelerine son verin. Masaüstü, tarayıcı ve mobil cihazlardan aynı merkez veri üzerinde eşzamanlı çalışın. Bedelsiz kurulum ve eğitim fırsatı." />
+  <meta property="og:title" content="Safire ERP | Yedek Parça Stok Takip Programı, Tedarik Takip ve Fatura Yazılımı (Antakya, Hatay)" />
+  <meta property="og:description" content="Excel karmaşasına ve dağınık sipariş listelerine son verin. Masaüstü, tarayıcı ve mobil cihazlardan aynı merkez veri üzerinde eşzamanlı çalışın. Kurulum, veri aktarımı ve eğitim bedelsiz." />
   <meta property="og:url" content="https://gunayrecai.github.io/safire-web/" />
   <meta property="og:image" content="https://gunayrecai.github.io/safire-web/assets/og-safire-erp.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -47,7 +50,7 @@
         "alternateName": "Safire ERP Stok Takip Sistemi",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows, Web Tarayıcı, Android Mobil & El Terminali",
-        "softwareVersion": "1.0.417",
+        "softwareVersion": "1.0.430",
         "description": "Yedek parça ve genel ticaret işletmeleri için geliştirilmiş; barkod destekli stok takip, cari, fatura, irsaliye, kasa, mobil barkod ve Tedarik Takip modüllerini tek çatı altında toplayan merkezi ticari yazılım.",
         "url": "https://gunayrecai.github.io/safire-web/",
         "offers": {
@@ -282,6 +285,14 @@
           </a>
         </div>
 
+        <!-- Canlı Demo Açıklaması: ziyaretçi ne göreceğini bilsin -->
+        <p class="mt-4 text-center text-xs sm:text-sm text-purple-200/80 max-w-3xl mx-auto">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 border border-white/15 font-semibold text-white">Canlı Demo</span>
+          — <strong class="text-white">kurulum gerektirmez</strong>, aşağıdaki ekranları <em>örnek veriyle</em> inceleyin.
+          Gerçek stok ve irsaliye verinizi görmek için <button type="button" onclick="openWebPanelModal()" class="underline font-semibold text-white hover:text-amber-200 transition cursor-pointer bg-transparent border-0 p-0">Web Paneli</button>
+          bölümünden kendi sunucu adresinizi girin.
+        </p>
+
         <!-- Hızlı Güven Göstergeleri -->
         <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-6 max-w-3xl mx-auto text-left sm:text-center pt-6 border-t border-white/10">
           <div>
@@ -307,6 +318,8 @@
       <div id="canli-onizleme" class="mt-12 sm:mt-16 scroll-mt-24">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3 px-1">
           <div class="flex items-center gap-2 text-xs sm:text-sm text-purple-200">
+            <span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+            <span><strong>Canlı Demo — örnek veri:</strong> aşağıdaki modül kartlarına tıklayarak ekranları inceleyin. Kurulum ve şifre gerekmez.</span>
             <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
             <span><strong>Etkileşimli Ekran Önizlemesi:</strong> Aşağıdaki herhangi bir modül kartına tıklayarak detaylarını inceleyin.</span>
           </div>
@@ -562,7 +575,7 @@
               <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
               <span class="font-medium text-slate-700">SQLite & Merkez API - Aktif</span>
             </div>
-            <div class="font-mono">Safire ERP v1.0.417</div>
+            <div class="font-mono">Safire ERP v1.0.430</div>
           </div>
         </div>
       </div>
@@ -1212,7 +1225,7 @@
       </div>
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-        <div>© 2026 Safire Bilgisayar. Tüm hakları saklıdır. (Safire ERP v1.0.417)</div>
+        <div>© 2026 Safire Bilgisayar. Tüm hakları saklıdır. (Safire ERP v1.0.430)</div>
         <div class="text-slate-500">Yedek Parça • Stok Takip • Cari • İrsaliye • Fatura • Tedarik Takip</div>
       </div>
     </div>
@@ -1243,6 +1256,21 @@
           Web Paneline Bağlan
         </button>
         <div id="webPanelStatusMsg" class="hidden p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900"></div>
+      </div>
+
+      <div class="mt-5 rounded-2xl bg-amber-50 border border-amber-200 p-4">
+        <div class="flex items-start gap-3">
+          <div class="w-9 h-9 rounded-xl bg-amber-400 text-amber-950 flex items-center justify-center font-black shrink-0">▶</div>
+          <div class="flex-1">
+            <div class="text-sm font-extrabold text-amber-950">Önce kurulum yapmadan deneyin</div>
+            <p class="text-xs text-amber-900/90 leading-relaxed mt-0.5">
+              Aşağıdaki canlı demo <strong>örnek verilerle</strong> çalışır; gerçek stok, cari veya fatura veriniz gösterilmez. Kendi verinizle çalışmak için bu ekranda sunucu adresinizi girin.
+            </p>
+            <button type="button" onclick="demoHizliDene()" class="mt-2.5 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold transition cursor-pointer">
+              🖥️ Canlı Demoyu Başlat (F2–F23)
+            </button>
+          </div>
+        </div>
       </div>
 
       <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
@@ -1584,6 +1612,16 @@
 
     // Ücretsiz Kurulum Formu İşlemleri
     let lastRequestSummary = '';
+
+    // Canlı demo: örnek veriyle ana ekran simülasyonuna git
+    function demoHizliDene() {
+      closeWebPanelModal();
+      const hedef = document.getElementById('canli-onizleme');
+      if (hedef) {
+        hedef.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        try { localStorage.setItem('safire.tedarik.demo', '1'); } catch (e) {}
+      }
+    }
 
     function onFormSuccess(company, contact, phone, city, reqType) {
       const successBox = document.getElementById('formSuccessBox');
