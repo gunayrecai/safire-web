@@ -50,7 +50,7 @@
         "alternateName": ["Safire ERP Stok Takip Sistemi", "Safire Stok Takip Programı", "Safire Stok", "Safire ERP Antakya", "Safire Yazılım"],
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Windows, Web Tarayıcı, Android Mobil & El Terminali",
-        "softwareVersion": "1.0.430",
+        "softwareVersion": "1.0.442",
         "description": "Yedek parça ve genel ticaret işletmeleri için geliştirilmiş; barkod destekli stok takip, cari, fatura, irsaliye, kasa, mobil barkod ve Tedarik Takip modüllerini tek çatı altında toplayan merkezi ticari yazılım.",
         "url": "https://gunayrecai.github.io/safire-web/",
         "offers": {
@@ -193,7 +193,7 @@
           <div>
             <div class="flex items-center gap-2">
               <span class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900">SAFİRE <span class="text-safire-700">ERP</span></span>
-              <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-safire-100 text-safire-800">v1.0</span>
+              <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-safire-100 text-safire-800">v1.0.442</span>
             </div>
             <p class="text-[11px] sm:text-xs text-slate-500 font-medium leading-none mt-0.5">Stok Takip & Ticari Yönetim Sistemi</p>
           </div>
@@ -204,7 +204,7 @@
           <a href="#canli-onizleme" class="hover:text-safire-700 transition-colors">Canlı Ekran</a>
           <a href="#tedarik-takip" class="inline-flex items-center gap-1.5 text-safire-800 hover:text-safire-600 transition-colors">
             <span>Tedarik Takip</span>
-            <span class="px-1.5 py-0.5 text-[10px] font-bold uppercase bg-amber-100 text-amber-800 rounded-md">Yeni F23</span>
+            <span class="px-1.5 py-0.5 text-[10px] font-bold uppercase bg-amber-100 text-amber-800 rounded-md">Yeni F21</span>
           </a>
           <a href="#moduller" class="hover:text-safire-700 transition-colors">Tüm Modüller</a>
           <a href="yedek-parca-stok-takip.html" class="hidden xl:inline hover:text-safire-700 transition-colors">Yedek Parça Stok</a>
@@ -246,7 +246,7 @@
       <a href="#canli-onizleme" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-safire-50 hover:text-safire-700">Canlı Arayüz Önizlemesi</a>
       <a href="#tedarik-takip" onclick="toggleMobileMenu()" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-sm font-semibold text-safire-800 bg-safire-50/70">
         <span>Tedarik Takip Modülü</span>
-        <span class="px-2 py-0.5 text-xs font-bold bg-amber-100 text-amber-800 rounded-md">F23 Yeni</span>
+        <span class="px-2 py-0.5 text-xs font-bold bg-amber-100 text-amber-800 rounded-md">F21 Yeni</span>
       </a>
       <a href="#moduller" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-safire-50 hover:text-safire-700">Tüm Modüller (14+ Modül)</a>
       <a href="#mimari" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-safire-50 hover:text-safire-700">Merkezi Mimari Nasıl Çalışır?</a>
@@ -315,7 +315,7 @@
             <div class="text-xs text-purple-200/80">Masaüstü, Web & Mobil</div>
           </div>
           <div>
-            <div class="text-xl sm:text-2xl font-extrabold text-amber-300">20+ Rapor</div>
+            <div class="text-xl sm:text-2xl font-extrabold text-amber-300">12 Rapor</div>
             <div class="text-xs text-purple-200/80">Gerçek FIFO / LIFO / ABG</div>
           </div>
           <div>
@@ -431,7 +431,7 @@
               </button>
             </div>
 
-            <!-- 2. Sıra: 4 Orta Modül Kartı (Alış Faturası F5, Satış İrsaliyesi F6, Alış İrsaliyesi F7, Tedarik Takip F23) -->
+            <!-- 2. Sıra: 4 Orta Modül Kartı (Alış Faturası F5, Satış İrsaliyesi F6, Alış İrsaliyesi F7, Tedarik Takip F21) -->
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-3 sm:mt-4">
               <button onclick="selectErpModule('alis-fatura')" id="tile-alis-fatura" class="erp-tile group bg-[#c8432e] hover:bg-[#b13825] text-white rounded-2xl p-4 sm:p-5 shadow-md hover:shadow-xl transition-all flex flex-col items-center justify-center text-center cursor-pointer">
                 <div class="w-10 h-10 rounded-xl bg-black/15 flex items-center justify-center mb-2 group-hover:scale-110 transition-transform">
@@ -475,7 +475,7 @@
                 </div>
                 <div class="text-base sm:text-lg font-extrabold">Tedarik Takip</div>
                 <div class="text-[11px] text-indigo-100">Eksik Kalem & Tedarikçi</div>
-                <span class="mt-2 px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[11px] font-extrabold">F23</span>
+                <span class="mt-2 px-2.5 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[11px] font-extrabold">F21</span>
               </button>
             </div>
 
@@ -547,7 +547,7 @@
               <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
                 <div>
                   <div class="flex flex-wrap items-center gap-2.5">
-                    <span id="previewBadge" class="px-3 py-1 rounded-lg text-xs font-extrabold bg-[#213380] text-white">F23 • YENİ MODÜL</span>
+                    <span id="previewBadge" class="px-3 py-1 rounded-lg text-xs font-extrabold bg-[#213380] text-white">F21 • YENİ MODÜL</span>
                     <h3 id="previewTitle" class="text-lg sm:text-xl font-extrabold text-slate-900">Tedarik Takip — Eksik Kalem & Tedarikçi Yönetimi</h3>
                   </div>
                   <p id="previewDesc" class="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed max-w-4xl">
@@ -586,20 +586,20 @@
               <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
               <span class="font-medium text-slate-700">SQLite & Merkez API - Aktif</span>
             </div>
-            <div class="font-mono">Safire ERP v1.0.430</div>
+            <div class="font-mono">Safire ERP v1.0.442</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ÖNE ÇIKAN YENİ MODÜL: TEDARİK TAKİP (F23) ÖZEL VİTRİNİ -->
+  <!-- ÖNE ÇIKAN YENİ MODÜL: TEDARİK TAKİP (F21) ÖZEL VİTRİNİ -->
   <section id="tedarik-takip" class="py-16 sm:py-24 bg-slate-50 scroll-mt-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
         <div class="max-w-3xl">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-100 text-indigo-900 text-xs font-bold mb-3">
-            <span>F23 • YENİ VE GÜNCEL MODÜL</span>
+            <span>F21 • YENİ VE GÜNCEL MODÜL</span>
           </div>
           <h2 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
             Tedarik Takip: Satış İrsaliyesinden Eksik Kalem Analizi ve Sipariş Yönetimi
@@ -821,13 +821,13 @@
           </p>
         </article>
 
-        <!-- 10. 20'den Fazla Rapor & Maliyet Analizi -->
+        <!-- 10. Raporlar & Maliyet Analizi -->
         <article class="module-card bg-slate-50 rounded-2xl p-6 border border-slate-200/90 hover:border-blue-400 hover:shadow-lg transition" data-category="finans-rapor">
           <div class="flex items-center justify-between mb-4">
             <div class="w-11 h-11 rounded-xl bg-[#28479c] text-white flex items-center justify-center font-bold">
               <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
             </div>
-            <span class="px-2.5 py-1 rounded-lg bg-blue-100 text-blue-900 text-xs font-extrabold">F8 • 20+ Rapor</span>
+            <span class="px-2.5 py-1 rounded-lg bg-blue-100 text-blue-900 text-xs font-extrabold">F8 • 12 Rapor</span>
           </div>
           <h3 class="text-lg font-extrabold text-slate-900">Gelişmiş Raporlar & Maliyet</h3>
           <p class="mt-2 text-sm text-slate-600 leading-relaxed">
@@ -1190,7 +1190,7 @@
         <div>
           <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-3">Çözümler & Modüller</h4>
           <ul class="space-y-2 text-sm">
-            <li><a href="tedarik-takip.html" class="hover:text-white transition">Tedarik Takip (F23)</a></li>
+            <li><a href="tedarik-takip.html" class="hover:text-white transition">Tedarik Takip (F21)</a></li>
             <li><a href="yedek-parca-stok-takip.html" class="hover:text-white transition">Stok & Yedek Parça Yönetimi</a></li>
             <li><a href="#moduller" class="hover:text-white transition">Mobil & El Terminali Barkod</a></li>
             <li><a href="#moduller" class="hover:text-white transition">FIFO / LIFO Maliyet Raporları</a></li>
@@ -1213,7 +1213,7 @@
       </div>
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
-        <div>© 2026 Safire Bilgisayar. Tüm hakları saklıdır. (Safire ERP v1.0.430)</div>
+        <div>© 2026 Safire Bilgisayar. Tüm hakları saklıdır. (Safire ERP v1.0.442)</div>
         <div class="text-slate-500">Yedek Parça • Stok Takip • Cari • İrsaliye • Fatura • Tedarik Takip</div>
       </div>
     </div>
@@ -1273,7 +1273,7 @@
     // Canlı Ekran Önizlemesi Modül Verileri
     const erpModuleData = {
       'tedarik': {
-        badge: 'F23 • YENİ VE GÜNCEL MODÜL',
+        badge: 'F21 • YENİ VE GÜNCEL MODÜL',
         badgeBg: '#213380',
         title: 'Tedarik Takip — Eksik Kalem & Tedarikçi Yönetimi',
         desc: 'Satış irsaliyelerinden gelen eksik kalemler otomatik olarak analiz edilir, tedarik havuzuna alınır, tedarikçiye atanır ve sipariş fişine dönüştürülür. Tarayıcıdaki Tedarik Takip paneli, merkez API’den gelen veriyi eksiksiz okuyarak masaüstüyle birebir eşleşir.',
@@ -1336,7 +1336,7 @@
         badge: 'F6 • SATIŞ İRSALİYESİ',
         badgeBg: '#16876d',
         title: 'Satış İrsaliyesi — Mal Teslimat ve Eksik Analizi',
-        desc: 'Müşteri sevkiyatlarını hızla kaydedin. İrsaliyedeki eksik kalemler otomatik olarak Tedarik Takip (F23) havuzuna aktarılır.',
+        desc: 'Müşteri sevkiyatlarını hızla kaydedin. İrsaliyedeki eksik kalemler otomatik olarak Tedarik Takip (F21) havuzuna aktarılır.',
         bullets: [
           'Tedarik Takip modülüne otomatik eksik aktarımı',
           'Tek tıkla ilgili sipariş fişine ulaşım',
@@ -1357,7 +1357,7 @@
         ]
       },
       'raporlama': {
-        badge: 'F8 • 20+ RAPOR',
+        badge: 'F8 • 12 RAPOR',
         badgeBg: '#28479c',
         title: 'Gelişmiş Raporlama & FIFO / LIFO Maliyet Analizi',
         desc: 'Cari mizan, mutabakat, stok hareketleri, envanter, ABC analizi ve maliyet-kârlılık raporları. Geçmiş stok hareketlerinden gerçek FIFO, LIFO ve Ağırlıklı Ortalama hesaplanır.',
